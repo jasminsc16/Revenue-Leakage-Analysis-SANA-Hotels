@@ -18,5 +18,7 @@ Revenue is ADR x nights (extras excluded). Scenarios are illustrative, and stric
 ## Data and tools
 Public hotel booking demand dataset (TidyTuesday). Independent portfolio project, not affiliated with SANA Hotels. Python (pandas, scikit-learn), Excel, and Tableau.
 
-**Dashboard:** [Tableau Public link] · **Scripts:** /scripts · **Data dictionary:** /data_dictionary.csv
+**Dashboard:** *Coming Soon*  
+**Scripts:** [Loading and Exploring](https://github.com/jasminsc16/Revenue-Optimization-Analysis-SANA-Hotels/edit/main/README.md#:~:text=T-,01_load_and_explore,-.py)
+**Data dictionary:** /data_dictionary.csv
 
