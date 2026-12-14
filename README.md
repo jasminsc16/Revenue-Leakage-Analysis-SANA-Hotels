@@ -21,6 +21,9 @@ Public hotel booking demand dataset (TidyTuesday). Independent portfolio project
 **Dashboard:** *Coming Soon* 
 
 
+**Static Slides of Individual Charts:** [Revenue Leakage Analysis Slides](https://github.com/jasminsc16/Revenue-Leakage-Analysis-SANA-Hotels/blob/main/Revenue%20Leakage%20Analysis_Slide%20Version.pptx)
+
+
 **Scripts:** 
 [Loading and Exploring](https://github.com/jasminsc16/Revenue-Optimization-Analysis-SANA-Hotels/blob/main/01_load_and_explore.py)
 [Timing, Trends, and Data Quality](https://github.com/jasminsc16/Revenue-Optimization-Analysis-SANA-Hotels/blob/main/02_timing_trends_data_quality.py)
