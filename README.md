@@ -8,7 +8,7 @@
 SANA Hotels, a Portuguese hotel group founded in 1999, operates Myriad by SANA (a city hotel) and EPIC SANA Algarve (a resort hotel). This portfolio case study analyzes 119,389 bookings (July 2015 – August 2017) to find where canceled bookings are costing revenue and what operations, marketing and finance could do about it. The goal is operational improvement; cancellation rates are in line with European benchmarks, but one pattern is getting worse.
 
 ## Key areas
-* **Cancellation leakage:** Quantifies expected, realized and canceled revenue by hotel, market segment, deposit type, and channel.
+* **Cancellation leakage:** Quantifies expected, realized and unrealized revenue by hotel, market segment, deposit type, and channel.
 * **2017 deterioration:** Online TA cancel rates for bookings made 31+ days ahead rose in 2017 (91–180 days: 39% to 47%; 181–365 days: 44% to 56%), while short-lead bookings stayed flat.
 * **Recovery scenarios:** Sizes three levers: a deposit or tighter cancellation window on long-lead bookings, fewer Online TA cancellations, and reselling late-canceled rooms.
 
